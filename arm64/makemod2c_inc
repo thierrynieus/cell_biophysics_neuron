@@ -1,0 +1,72 @@
+Ampa.cpp: ../Ampa.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "..";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "Ampa.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
+
+./Ampa.o: Ampa.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<\\n"
+	$(CXXCOMPILE) -I".." $(INCLUDES) -fPIC -c "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<" -o $@
+
+Ampa_ver2.cpp: ../Ampa_ver2.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "..";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "Ampa_ver2.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
+
+./Ampa_ver2.o: Ampa_ver2.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<\\n"
+	$(CXXCOMPILE) -I".." $(INCLUDES) -fPIC -c "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<" -o $@
+
+GABA.cpp: ../GABA.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "..";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "GABA.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
+
+./GABA.o: GABA.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<\\n"
+	$(CXXCOMPILE) -I".." $(INCLUDES) -fPIC -c "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<" -o $@
+
+Grc_sine.cpp: ../Grc_sine.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "..";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "Grc_sine.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
+
+./Grc_sine.o: Grc_sine.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<\\n"
+	$(CXXCOMPILE) -I".." $(INCLUDES) -fPIC -c "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<" -o $@
+
+Pregen.cpp: ../Pregen.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "..";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "Pregen.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
+
+./Pregen.o: Pregen.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<\\n"
+	$(CXXCOMPILE) -I".." $(INCLUDES) -fPIC -c "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<" -o $@
+
+leak.cpp: ../leak.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "..";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "leak.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
+
+./leak.o: leak.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<\\n"
+	$(CXXCOMPILE) -I".." $(INCLUDES) -fPIC -c "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<" -o $@
+
+potassium.cpp: ../potassium.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "..";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "potassium.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
+
+./potassium.o: potassium.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<\\n"
+	$(CXXCOMPILE) -I".." $(INCLUDES) -fPIC -c "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<" -o $@
+
+ramp.cpp: ../ramp.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "..";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "ramp.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
+
+./ramp.o: ramp.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<\\n"
+	$(CXXCOMPILE) -I".." $(INCLUDES) -fPIC -c "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<" -o $@
+
+sodium.cpp: ../sodium.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "..";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "sodium.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
+
+./sodium.o: sodium.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<\\n"
+	$(CXXCOMPILE) -I".." $(INCLUDES) -fPIC -c "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<" -o $@
+

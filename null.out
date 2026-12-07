@@ -1,0 +1,8 @@
+/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron
+cfiles =
+Mod files: "Ampa.mod" "Ampa_ver2.mod" "GABA.mod" "Grc_sine.mod" "Pregen.mod" "leak.mod" "potassium.mod" "ramp.mod" "sodium.mod"
+
+MODOBJS= ./Ampa.o ./Ampa_ver2.o ./GABA.o ./Grc_sine.o ./Pregen.o ./leak.o ./potassium.o ./ramp.o ./sodium.o
+ -> [32mCompiling[0m mod_func.cpp
+ => [32mLINKING[0m shared library "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/./libnrnmech.dylib"
+Successfully created arm64/special
