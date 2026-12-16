@@ -1,6 +1,0 @@
-neuron==9.0.2
-numpy
-scipy
-matplotlib
-pandas
-ipywidgets
