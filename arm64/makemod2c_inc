@@ -1,3 +1,11 @@
+Grc_sine.cpp: ../nrnMod/Grc_sine.mod $(NOCMODL)
+	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
+	(cd "../nrnMod";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "Grc_sine.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
+
+./Grc_sine.o: Grc_sine.cpp
+	@printf " -> $(C_GREEN)Compiling$(C_RESET) /Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<\\n"
+	$(CXXCOMPILE) -I"../nrnMod" $(INCLUDES) -fPIC -c "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64/$<" -o $@
+
 leak.cpp: ../nrnMod/leak.mod $(NOCMODL)
 	@printf " -> $(C_GREEN)NMODL$(C_RESET) $<\\n"
 	(cd "../nrnMod";  MODLUNIT=$(NRNUNITS) $(NOCMODL) "leak.mod"  -o "/Users/thierry.nieus/Documents/teaching/UNIMI/cell_biophysics_neuron/arm64" )
